@@ -1,4 +1,5 @@
 1. Download the latest release available for your version of GLPI and Jamf Pro. The compatible versions are listed at least in the first release of a new major version (X.0.0).
+
 Version Info:
 * The major version number changes with a new GLPI release.
 * The minor version number changes with a new plugin feature release.
